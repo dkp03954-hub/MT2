@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Faculties</title>
+    <style>
+        /* Reset & Base Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            padding: 40px 20px;
+        }
+
+        /* Header Section */
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            color: #1a237e;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1rem;
+            color: #555;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Flexbox Container for Faculty Cards */
+        .faculty-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Individual Faculty Card */
+        .faculty-card {
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            width: 260px;
+            padding: 25px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .faculty-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Faculty Image */
+        .faculty-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #1a237e;
+            margin-bottom: 15px;
+        }
+
+        /* Faculty Details */
+        .faculty-name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #1a237e;
+            margin-bottom: 8px;
+        }
+
+        .faculty-designation {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: #444;
+            margin-bottom: 5px;
+        }
+
+        .faculty-department {
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 8px;
+        }
+
+        .faculty-email {
+            font-size: 0.85rem;
+            color: #0d47a1;
+            text-decoration: none;
+            margin-bottom: 15px;
+            word-break: break-all;
+        }
+
+        .faculty-email:hover {
+            text-decoration: underline;
+        }
+
+        /* Action Button (Pushed to bottom for uniform alignment) */
+        .know-more-btn {
+            margin-top: auto;
+            display: inline-block;
+            padding: 8px 20px;
+            background-color: #1a237e;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+        }
+
+        .know-more-btn:hover {
+            background-color: #3949ab;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Our Faculties</h1>
+        <p>Professors who are held in high regard, especially within their field or profession.</p>
+    </div>
+
+    <div class="faculty-container">
+
+        <!-- Faculty Card 1 -->
+        <div class="faculty-card">
+            <img src="faculty 1.webp" alt="Dr. Ramesh P. Nishank" class="faculty-img">
+            <h2 class="faculty-name">Dr. Ramesh P. Nishank</h2>
+            <p class="faculty-designation">Chief Patron / Former Minister</p>
+            <p class="faculty-department">Department: Ministry of Education</p>
+            <a href="mailto:ramesh.nishank@aicte.gov.in" class="faculty-email">ramesh.nishank@aicte.gov.in</a>
+            <a href="#" class="know-more-btn">Know More</a>
+        </div>
+
+        <!-- Faculty Card 2 -->
+        <div class="faculty-card">
+            <img src="faculty 2.webp" alt="Prof. M.P. Poonia" class="faculty-img">
+            <h2 class="faculty-name">Prof. M.P. Poonia</h2>
+            <p class="faculty-designation">Vice Chairman, AICTE</p>
+            <p class="faculty-department">Department: Technical Education</p>
+            <a href="mailto:mp.poonia@aicte.gov.in" class="faculty-email">mp.poonia@aicte.gov.in</a>
+            <a href="#" class="know-more-btn">Know More</a>
+        </div>
+
+        <!-- Faculty Card 3 -->
+        <div class="faculty-card">
+            <img src="faculty 3.webp" alt="Prof. Rajive Kumar" class="faculty-img">
+            <h2 class="faculty-name">Prof. Rajive Kumar</h2>
+            <p class="faculty-designation">Secretary, AICTE</p>
+            <p class="faculty-department">Department: Administration</p>
+            <a href="mailto:rajive.kumar@aicte.gov.in" class="faculty-email">rajive.kumar@aicte.gov.in</a>
+            <a href="#" class="know-more-btn">Know More</a>
+        </div>
+
+        <!-- Faculty Card 4 -->
+        <div class="faculty-card">
+            <img src="faculty 4.webp" alt="Prof. Anil Sahasrabudhe" class="faculty-img">
+            <h2 class="faculty-name">Prof. Anil Sahasrabudhe</h2>
+            <p class="faculty-designation">Hon'ble Chairman, AICTE</p>
+            <p class="faculty-department">Department: Executive Leadership</p>
+            <a href="mailto:anil.s@aicte.gov.in" class="faculty-email">anil.s@aicte.gov.in</a>
+            <a href="#" class="know-more-btn">Know More</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
